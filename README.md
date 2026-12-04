@@ -1,140 +1,131 @@
-<!-- AYUSH TRIPATHI | ANIME x CYBERPUNK PROFILE --><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,40:170B35,75:5B21B6,100:00E5FF&height=220&section=header&text=AYUSH%20TRIPATHI&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DREAM%20%E2%80%A2%20LEARN%20%E2%80%A2%20BUILD&descSize=16&descAlignY=57" width="100%" alt="Ayush Tripathi cyberpunk banner"/>
-</p><h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Ayush+Tripathi+%F0%9F%91%8B;Aspiring+Software+Developer;Exploring+AI+%26+Machine+Learning;Code.+Create.+Evolve.+Repeat." alt="Animated developer introduction"/>
-</h3><p align="center">
-  <a href="https://github.com/AyushByte-eng">
-    <img src="https://img.shields.io/badge/GitHub-AyushByte--eng-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub profile"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ayush-tripathi-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
-  </a>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/CLASS-Developer%20in%20Progress-7B2CBF?style=flat-square" alt="Developer in progress"/>
-  <img src="https://img.shields.io/badge/FOCUS-Software%20%2B%20AI-00E5FF?style=flat-square&logoColor=black" alt="Software development and AI"/>
-  <img src="https://img.shields.io/badge/MODE-Building-FF4FD8?style=flat-square" alt="Building mode"/>
-</p>---
+<!-- ===================== AYUSH TRIPATHI ===================== -->
 
-⚡ "whoami" — The Developer Behind the Screen
+<div align="center">
 
-Hey! I'm Ayush Tripathi, a B.Tech student at Deen Dayal Upadhyaya Gorakhpur University, exploring the world of software development and AI.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:241044,100:5630A8&height=190&section=header&text=AYUSH%20TRIPATHI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=CODE%20%7C%20BUILD%20%7C%20INNOVATE&descAlignY=60&animation=twinkling" width="100%"/>
 
-I'm building my skills one concept, one project, and one bug at a time.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=B68CFF&center=true&vCenter=true&width=650&lines=Initializing+Developer+Environment...;B.Tech+Student+%7C+AI+%26+ML;Aspiring+Software+Developer;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Code" />
 
-- 💻 Learning programming and software development.
-- 🐍 Strengthening my Python fundamentals.
-- ⚙️ Exploring C++, algorithms, and problem-solving.
-- 🤖 Working toward AI, Machine Learning, and Data Science.
-- 🎨 Interested in UI/UX design, Figma, and creative web experiences.
-- 🚀 Interested in open source, hackathons, and team collaboration.
+<br/>
 
-class AyushTripathi:
-    def __init__(self):
-        self.role = "B.Tech Student & Aspiring Developer"
-        self.interests = [
-            "Software Development",
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Problem Solving",
-        ]
-        self.mindset = "Learn -> Build -> Improve"
+<img src="https://komarev.com/ghpvc/?username=AyushByte-eng&style=for-the-badge&color=7B2CBF&label=PROFILE+VISITORS"/>
 
-    def current_mission(self):
-        return "Turning ideas into real projects."
-
-
-me = AyushTripathi()
-print(me.current_mission())
-
-«🌌 The goal isn't to look like an expert. It's to become one.»
+</div>
 
 ---
 
-🗡️ Tech Arsenal
+## `01 // SYSTEM INFORMATION`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,git,github,vscode,figma&theme=dark" alt="Programming languages and developer tools"/>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-Learning-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Workflow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub"/>
-</p>Currently exploring: AI/ML fundamentals, software engineering practices, DSA, and better project-building workflows.
+```yaml
+USER       : AYUSH TRIPATHI
+USERNAME   : AyushByte-eng
+ROLE       : B.Tech Student
+BRANCH     : Artificial Intelligence & Machine Learning
+INTERESTS  : Software Development | AI | ML | DSA
+STATUS     : Learning • Building • Experimenting
+LOCATION   : India
+MISSION    : Build something meaningful.
+```
 
----
+## `02 // DEVELOPER DESKTOP`
 
-🚀 Projects — My Digital Dojo
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/AyushByte-eng/ykfashion">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AyushByte-eng&repo=ykfashion&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=FF4FD8" width="49%" alt="YK Fashion project card"/>
-  </a>
-  <a href="https://github.com/AyushByte-eng/hardware-shop-website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AyushByte-eng&repo=hardware-shop-website&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=FF4FD8" width="49%" alt="Hardware Shop Website project card"/>
-  </a>
-</p>🛍️ YK Fashion
+### 💻 CODING ENVIRONMENT
 
-A fashion landing-page project designed using Figma.
+<img src="https://github-readme-stats.vercel.app/api?username=AyushByte-eng&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=BD93F9&icon_color=BD93F9&text_color=E6D9FF" width="49%"/>
 
-Focus: UI/UX design and fashion website concepts.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushByte-eng&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=BD93F9&text_color=E6D9FF" width="49%"/>
 
-"⟶ Explore the repository" (https://github.com/AyushByte-eng/ykfashion)
+### ⚡ CONTRIBUTION ACTIVITY
 
-🔧 Hardware Shop Website
+<img src="https://streak-stats.demolab.com?user=AyushByte-eng&theme=midnight-purple&hide_border=true&background=0D0718&ring=BD93F9&fire=FF79C6&currStreakLabel=BD93F9" width="80%"/>
 
-A website project created for a hardware shop.
-
-Focus: Website development and practical project building.
-
-"⟶ Explore the repository" (https://github.com/AyushByte-eng/hardware-shop-website)
-
-🐍 Python Projects
-
-Practicing programming through beginner-friendly Python projects and coding exercises.
-
-"⟶ Explore all repositories" (https://github.com/AyushByte-eng?tab=repositories)
+</div>
 
 ---
 
-📊 GitHub Power Level
+## `03 // TERMINAL`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AyushByte-eng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=FF4FD8&rank_icon=github" height="170" alt="GitHub profile statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushByte-eng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&langs_count=6" height="170" alt="Most used programming languages"/>
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=AyushByte-eng&theme=tokyonight&hide_border=true&background=0D1117&ring=FF4FD8&fire=00E5FF&currStreakLabel=00E5FF" width="80%" alt="GitHub contribution streak"/>
-</p><p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushByte-eng&bg_color=0D1117&color=00E5FF&line=9D4EDD&point=FF4FD8&area=true&hide_border=true&custom_title=AYUSH%20%E2%80%94%20CONTRIBUTION%20MATRIX" width="100%" alt="GitHub contribution activity"/>
-</p>---
+```bash
+┌──(ayush㉿developer)-[~/projects]
+└─$ whoami
 
-🎯 Current Quest Log
+Ayush Tripathi
 
-- [ ] Level up Python programming.
-- [ ] Strengthen C++ and DSA fundamentals.
-- [ ] Build more useful, well-documented projects.
-- [ ] Explore Machine Learning and AI applications.
-- [ ] Improve GitHub collaboration skills.
-- [ ] Participate in hackathons and contribute to open source.
+┌──(ayush㉿developer)-[~/skills]
+└─$ ls
 
-Main quest: Become a skilled software developer with a strong foundation in AI/ML.
+Python/
+C++/
+DSA/
+Git-GitHub/
+Artificial-Intelligence/
+Machine-Learning/
+Web-Development/
+
+┌──(ayush㉿developer)-[~/mission]
+└─$ ./start_learning.sh
+
+[+] Initializing developer environment...
+[+] Learning new technologies...
+[+] Building projects...
+[+] Improving problem-solving skills...
+[+] Status: RUNNING
+```
+
+## `04 // MY PROJECT DIRECTORY`
+
+<div align="center">
+
+<a href="https://github.com/AyushByte-eng/ykfashion">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AyushByte-eng&repo=ykfashion&theme=midnight-purple&hide_border=true&bg_color=0D0718"/>
+</a>
+
+<a href="https://github.com/AyushByte-eng/hardware-shop-website">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AyushByte-eng&repo=hardware-shop-website&theme=midnight-purple&hide_border=true&bg_color=0D0718"/>
+</a>
+
+</div>
 
 ---
 
-🌐 Find Me Online
+## `05 // TECH ARSENAL`
 
-<p align="center">
-  <a href="https://github.com/AyushByte-eng">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ayush-tripathi-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p><p align="center">
-  <i>「 Every expert was once a beginner who refused to stop. 」</i>
-</p><p align="center">
-  <b>⚡ DREAM BIG · CODE HARD · EVOLVE ALWAYS ⚡</b>
-</p><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,40:170B35,75:5B21B6,100:00E5FF&height=120&section=footer" width="100%" alt="Anime cyberpunk footer"/>
-</p><!--
-Profile widgets are provided by external services and may be temporarily
-unavailable. Statistics and language charts depend on repository data.
--->
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,js,git,github,vscode,flutter,figma&theme=dark" />
+
+</div>
+
+---
+
+## `06 // CONNECT TO MY NETWORK`
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ayush-tripathi-dev">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://unstop.com/u/ayushtri49711">
+<img src="https://img.shields.io/badge/UNSTOP-My%20Profile-9D4EDD?style=for-the-badge&logo=target&logoColor=white"/>
+</a>
+
+<a href="https://github.com/AyushByte-eng">
+<img src="https://img.shields.io/badge/GITHUB-Follow-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### `SYSTEM MESSAGE`
+
+**"Dream it. Learn it. Build it."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5630A8,100:090014&height=110&section=footer"/>
+
+</div>
